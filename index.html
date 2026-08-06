@@ -1,0 +1,792 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+
+<!-- DEMO: remove noindex when site goes live -->
+<meta name="robots" content="noindex">
+
+<title>Junk by the Sea | Junk Removal in Salinas, Monterey &amp; the Coast</title>
+<meta name="description" content="Friendly, on-time junk removal and hauling around Salinas, Monterey and the coast. Furniture, appliances, yard debris and full cleanouts. Rated a perfect 5.0 on Google with 23 reviews. Call or text Edward at (831) 594-5922.">
+
+<!-- Open Graph / social preview -->
+<meta property="og:type" content="website">
+<meta property="og:title" content="Junk by the Sea — Junk Removal in Salinas &amp; the Monterey Coast">
+<meta property="og:description" content="Point at the pile — it's gone. Furniture, appliances, yard debris and whole cleanouts hauled off across Salinas, Monterey and the coast. Perfect 5.0 on Google, 23 reviews. Call or text (831) 594-5922, day or night.">
+<meta property="og:url" content="https://wilsoninnovations.net/junk-by-the-sea/">
+<meta property="og:image" content="https://images.unsplash.com/photo-1707905862671-5227ea6099ef?auto=format&fit=crop&w=1200&q=70">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Junk by the Sea — Junk Removal in Salinas &amp; the Monterey Coast">
+<meta name="twitter:description" content="Junk gone, coast clear. Text Edward a photo of your pile for a fast, fair quote. Perfect 5.0 on Google, available 24/7.">
+<meta name="twitter:image" content="https://images.unsplash.com/photo-1707905862671-5227ea6099ef?auto=format&fit=crop&w=1200&q=70">
+
+<meta name="theme-color" content="#0d7ea3">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Akatab:wght@400;500;600;700;900&family=Rakkas&display=swap" rel="stylesheet">
+
+<style>
+:root{
+  --sea:#0d7ea3;          /* ocean blue — primary */
+  --sea-2:#0a6486;        /* deeper ocean — AA on sand for text/buttons */
+  --sea-deep:#083f54;     /* deep teal */
+  --ink:#062633;          /* near-black sea navy — dark sections */
+  --ink-2:#0a3446;        /* panel navy */
+  --coral:#ff6f59;        /* coral accent */
+  --coral-2:#ff9078;      /* lighter coral (on dark / hover) */
+  --coral-deep:#cf3d26;   /* AA coral text on sand */
+  --sand:#fdf7ec;         /* sunbleached cream base */
+  --sand-2:#f5ecd8;       /* deeper sand alt sections */
+  --paper:#ffffff;        /* lightest card */
+  --body:#12333f;         /* body text on sand */
+  --body-soft:#4d6873;    /* muted body text on sand */
+  --line:rgba(6,38,51,.14);
+  --shadow:0 22px 48px -26px rgba(6,38,51,.55);
+  --radius:16px;
+}
+
+*{box-sizing:border-box}
+html,body{overflow-x:clip}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  background:var(--sand);
+  color:var(--body);
+  font-family:"Akatab",system-ui,-apple-system,Segoe UI,Roboto,sans-serif;
+  font-size:17px;line-height:1.65;font-weight:400;
+  -webkit-font-smoothing:antialiased;
+  text-rendering:optimizeLegibility;
+}
+img{max-width:100%;display:block}
+a{color:inherit}
+h1,h2,h3,.display{
+  font-family:"Rakkas","Akatab",serif;
+  font-weight:400;line-height:1.02;margin:0;
+  letter-spacing:.005em;
+}
+p{margin:0 0 1rem}
+p:last-child{margin-bottom:0}
+
+.wrap{width:100%;max-width:1140px;margin:0 auto;padding-left:22px;padding-right:22px}
+.section{padding-top:78px;padding-bottom:78px}
+
+/* wave-y top stripe */
+.stripe{
+  height:9px;
+  background:repeating-linear-gradient(90deg,var(--sea) 0 26px,var(--coral) 26px 52px);
+}
+
+/* SVG wave divider */
+.wave{display:block;width:100%;height:auto;line-height:0}
+.wave svg{display:block;width:100%;height:60px}
+
+.eyebrow{
+  font-family:"Akatab",sans-serif;font-weight:700;
+  text-transform:uppercase;letter-spacing:.16em;font-size:.74rem;
+  color:var(--sea-2);margin:0 0 14px;
+}
+.section-head{max-width:800px;margin:0 0 46px}
+.section-head h2{font-size:clamp(2.5rem,7vw,4rem)}
+.section-head h2 em{font-style:normal;color:var(--coral-deep)}
+.section-head p{color:var(--body-soft);font-size:1.07rem;margin-top:14px}
+
+/* ---------- buttons ---------- */
+.btn{
+  display:inline-flex;align-items:center;gap:.55rem;justify-content:center;
+  font-family:"Akatab",sans-serif;font-weight:700;font-size:1.02rem;
+  letter-spacing:.005em;text-decoration:none;cursor:pointer;
+  padding:14px 24px;border-radius:13px;border:2px solid transparent;
+  line-height:1.15;transition:transform .12s ease,box-shadow .12s ease,background .12s ease;
+}
+.btn svg{width:19px;height:19px;flex:none}
+.btn-primary{background:var(--coral);color:var(--ink);box-shadow:0 14px 26px -12px rgba(255,111,89,.8)}
+.btn-primary:hover{transform:translateY(-2px);background:var(--coral-2);box-shadow:0 20px 32px -12px rgba(255,111,89,.9)}
+.btn-sea{background:var(--sea-2);color:#fff;box-shadow:0 14px 26px -14px rgba(10,100,134,.85)}
+.btn-sea:hover{transform:translateY(-2px)}
+.btn-light{background:var(--paper);color:var(--sea-deep)}
+.btn-light:hover{transform:translateY(-2px)}
+.btn-ghost{background:transparent;color:var(--ink);border-color:var(--ink)}
+.btn-ghost:hover{background:var(--ink);color:var(--sand)}
+a:focus-visible,button:focus-visible,.btn:focus-visible{
+  outline:3px solid var(--coral);outline-offset:3px;border-radius:12px;
+}
+
+/* ---------- header ---------- */
+.site-header{
+  position:sticky;top:0;z-index:60;
+  background:rgba(253,247,236,.94);
+  backdrop-filter:blur(8px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{
+  display:flex;align-items:center;gap:12px;
+  min-height:66px;padding-top:8px;padding-bottom:8px;
+}
+.brand{display:flex;align-items:center;gap:11px;text-decoration:none;color:var(--sea-deep);min-width:0}
+.brand-mark{
+  flex:none;width:46px;height:46px;border-radius:14px;
+  background:var(--sea);color:#fff;
+  display:grid;place-items:center;box-shadow:0 8px 16px -8px rgba(13,126,163,.9);
+}
+.brand-mark svg{width:26px;height:26px}
+.brand-name{
+  font-family:"Rakkas",serif;
+  font-size:1.68rem;line-height:.98;letter-spacing:.01em;color:var(--sea-deep);
+  min-width:0;
+}
+.brand-name b{display:block;font-weight:400}
+.brand-name span{
+  display:block;font-family:"Akatab",sans-serif;font-weight:600;
+  font-size:.56rem;letter-spacing:.15em;color:var(--body-soft);margin-top:3px;text-transform:uppercase;
+}
+.header-nav{display:none;gap:26px;align-items:center}
+.header-nav a{
+  text-decoration:none;font-weight:600;font-size:.98rem;color:var(--sea-deep);
+  padding:6px 2px;border-bottom:2px solid transparent;
+}
+.header-nav a:hover{border-bottom-color:var(--coral)}
+.header-cta{margin-left:auto;display:flex;gap:9px;align-items:center}
+.header-call{
+  display:inline-flex;align-items:center;gap:8px;
+  background:var(--coral);color:var(--ink);text-decoration:none;
+  font-family:"Akatab",sans-serif;font-weight:700;font-size:.96rem;
+  padding:11px 15px;border-radius:12px;white-space:nowrap;line-height:1;
+  box-shadow:0 10px 20px -12px rgba(255,111,89,.9);
+}
+.header-call svg{width:18px;height:18px;flex:none}
+.header-call .lbl{display:none}
+
+/* ---------- hero ---------- */
+.hero{position:relative;color:var(--sand);isolation:isolate}
+.hero-bg{position:absolute;inset:0;z-index:-2;overflow:hidden;background:var(--ink)}
+.hero-bg img{width:100%;height:100%;object-fit:cover}
+.hero-bg::after{
+  content:"";position:absolute;inset:0;
+  background:
+    linear-gradient(180deg,rgba(6,38,51,.55) 0%,rgba(6,38,51,.66) 44%,rgba(6,38,51,.92) 100%),
+    linear-gradient(82deg,rgba(8,63,84,.9) 4%,rgba(8,63,84,.2) 76%);
+}
+.hero-inner{padding-top:74px;padding-bottom:92px;max-width:820px}
+.hero .badge{
+  display:inline-flex;align-items:center;gap:9px;flex-wrap:wrap;
+  background:rgba(253,247,236,.1);border:1px solid rgba(253,247,236,.3);
+  padding:8px 15px;border-radius:999px;font-weight:600;font-size:.86rem;
+  letter-spacing:.005em;margin-bottom:24px;
+}
+.hero .badge .stars{color:var(--coral-2);letter-spacing:.05em}
+.hero h1{
+  font-size:clamp(3.4rem,12vw,6.6rem);
+  text-shadow:0 4px 30px rgba(0,0,0,.4);
+}
+.hero h1 em{font-style:normal;color:var(--coral-2);display:block}
+.hero .lede{
+  font-size:clamp(1.06rem,2.4vw,1.32rem);line-height:1.6;
+  color:#eef6f2;max-width:640px;margin:22px 0 30px;font-weight:400;
+}
+.hero-actions{display:flex;flex-wrap:wrap;gap:12px}
+.hero-note{
+  margin-top:22px;font-size:.94rem;color:#dcece8;font-weight:600;
+  display:flex;align-items:center;gap:9px;
+}
+.hero-note svg{width:19px;height:19px;flex:none;color:var(--coral-2)}
+
+/* ---------- trust strip ---------- */
+.trust{background:var(--coral)}
+.trust-inner{
+  display:flex;flex-wrap:wrap;gap:14px 30px;
+  padding-top:20px;padding-bottom:20px;
+  justify-content:space-between;align-items:center;color:var(--ink);
+}
+.trust-item{display:flex;align-items:center;gap:11px;min-width:0;font-weight:700;font-size:.96rem}
+.trust-item .k{font-family:"Rakkas",serif;font-size:2rem;line-height:.8}
+.trust-item .stars{letter-spacing:.06em}
+.trust-item span{font-weight:500;font-size:.9rem}
+.trust-item svg{flex:none}
+
+/* ---------- hook / how it works ---------- */
+.hook{background:var(--ink);color:var(--sand);position:relative;overflow:hidden}
+.hook::before{
+  content:"";position:absolute;inset:0;opacity:.5;pointer-events:none;
+  background:radial-gradient(rgba(255,255,255,.045) 1.2px,transparent 1.3px) 0 0/18px 18px;
+}
+.hook .wrap{position:relative}
+.hook-grid{display:grid;gap:36px;align-items:center}
+.hook h2{font-size:clamp(2.5rem,7vw,4rem)}
+.hook h2 em{font-style:normal;color:var(--coral-2)}
+.hook p{color:#cfe0e3;font-size:1.09rem;margin-top:14px}
+.hook p em{font-style:italic;color:#eef6f2}
+.hook-actions{display:flex;flex-wrap:wrap;gap:12px;margin-top:26px}
+.hook-steps{display:grid;gap:14px}
+.step{
+  display:flex;gap:16px;align-items:flex-start;
+  background:rgba(253,247,236,.05);border:1px solid rgba(253,247,236,.13);
+  padding:16px 18px;border-radius:14px;min-width:0;
+}
+.step-num{
+  flex:none;width:44px;height:44px;border-radius:12px;
+  background:var(--coral);color:var(--ink);
+  font-family:"Rakkas",serif;font-size:1.5rem;
+  display:grid;place-items:center;line-height:1;
+}
+.step h3{font-size:1.16rem;font-family:"Akatab",sans-serif;font-weight:700;letter-spacing:0;color:var(--sand)}
+.step p{margin:3px 0 0;font-size:.95rem;color:#c4d8db;font-weight:400}
+
+/* ---------- services ---------- */
+.services{background:var(--sand)}
+.cards{display:grid;grid-template-columns:1fr;gap:18px}
+.card{
+  background:var(--paper);border:1px solid var(--line);border-radius:var(--radius);
+  padding:26px 24px;min-width:0;position:relative;overflow:hidden;
+  transition:transform .15s ease,box-shadow .15s ease;
+}
+.card:hover{transform:translateY(-3px);box-shadow:var(--shadow)}
+.card .ic{
+  width:52px;height:52px;border-radius:14px;margin-bottom:16px;
+  display:grid;place-items:center;background:#e3f1f5;color:var(--sea-2);
+}
+.card:nth-child(even) .ic{background:#ffe6df;color:var(--coral-deep)}
+.card .ic svg{width:27px;height:27px}
+.card h4{font-size:1.36rem;font-family:"Rakkas",serif;font-weight:400;letter-spacing:.01em;color:var(--sea-deep);margin:0}
+.card p{margin-top:8px;color:var(--body-soft);font-size:.98rem}
+
+/* ---------- why ---------- */
+.why{background:var(--sand-2)}
+.why-grid{display:grid;grid-template-columns:1fr;gap:16px}
+.why-item{display:flex;gap:15px;align-items:flex-start;min-width:0}
+.why-item .chk{
+  flex:none;width:44px;height:44px;border-radius:13px;background:var(--sea);
+  color:#fff;display:grid;place-items:center;
+}
+.why-item .chk svg{width:21px;height:21px}
+.why-item h3{font-size:1.44rem;font-family:"Rakkas",serif;font-weight:400;letter-spacing:.01em;color:var(--sea-deep)}
+.why-item p{margin-top:2px;color:var(--body-soft);font-size:.96rem}
+
+/* ---------- hours ---------- */
+.hours{background:var(--sand-2);padding-top:0}
+.hours-card{
+  background:var(--ink);color:var(--sand);border-radius:22px;
+  padding:36px 30px;box-shadow:var(--shadow);position:relative;overflow:hidden;
+}
+.hours-card::before{
+  content:"";position:absolute;inset:0;opacity:.5;pointer-events:none;
+  background:radial-gradient(rgba(255,255,255,.045) 1.2px,transparent 1.3px) 0 0/18px 18px;
+}
+.hours-grid{position:relative;display:grid;grid-template-columns:1fr;gap:26px;align-items:center}
+.hours-card .eyebrow{color:var(--coral-2)}
+.hours-card h2{font-size:clamp(2.2rem,6vw,3.2rem)}
+.hours-card p{color:#cfe0e3;margin-top:12px}
+.hours-list{list-style:none;margin:0;padding:0;display:grid;gap:2px;min-width:0}
+.hours-list li{
+  display:flex;justify-content:space-between;gap:16px;
+  padding:12px 4px;border-bottom:1px solid rgba(253,247,236,.13);
+  font-weight:600;font-size:.99rem;
+}
+.hours-list li:last-child{border-bottom:0}
+.hours-list .day{color:#eef6f2}
+.hours-list .time{color:var(--coral-2);font-weight:700;white-space:nowrap}
+.hours-open{
+  display:inline-flex;align-items:center;gap:8px;margin-top:16px;
+  background:rgba(255,111,89,.16);border:1px solid rgba(255,111,89,.4);
+  color:var(--coral-2);font-weight:700;font-size:.82rem;letter-spacing:.04em;
+  text-transform:uppercase;padding:7px 13px;border-radius:999px;
+}
+.hours-open .dot{width:9px;height:9px;border-radius:50%;background:var(--coral-2)}
+
+/* ---------- reviews ---------- */
+.reviews{background:var(--ink);color:var(--sand)}
+.reviews .section-head h2{color:var(--sand)}
+.reviews .section-head h2 em{color:var(--coral-2)}
+.reviews .section-head p{color:#c4d8db}
+.rev-rating{
+  display:inline-flex;align-items:center;gap:12px;flex-wrap:wrap;
+  background:rgba(253,247,236,.06);border:1px solid rgba(253,247,236,.14);
+  padding:10px 18px;border-radius:999px;margin-bottom:26px;font-weight:600;
+}
+.rev-rating .big{font-family:"Rakkas",serif;font-size:2rem;color:var(--coral-2);line-height:.8}
+.rev-rating .stars{color:var(--coral-2);letter-spacing:.08em;font-size:1.05rem}
+.rev-rating span{color:#c4d8db;font-weight:500;font-size:.92rem}
+.rev-grid{display:grid;grid-template-columns:1fr;gap:18px}
+.quote{
+  background:rgba(253,247,236,.05);border:1px solid rgba(253,247,236,.13);
+  border-radius:var(--radius);padding:24px 22px;min-width:0;
+  display:flex;flex-direction:column;
+}
+.quote .stars{color:var(--coral-2);letter-spacing:.08em;margin-bottom:12px;font-size:1rem}
+.quote blockquote{margin:0;font-size:1.02rem;line-height:1.6;color:#eef6f2;font-weight:400}
+.quote .who{
+  margin-top:18px;padding-top:15px;border-top:1px solid rgba(253,247,236,.13);
+  display:flex;align-items:center;gap:12px;
+}
+.quote .av{
+  flex:none;width:44px;height:44px;border-radius:12px;
+  background:var(--coral);color:var(--ink);display:grid;place-items:center;
+  font-family:"Rakkas",serif;font-size:1.4rem;line-height:1;
+}
+.quote .who b{font-weight:700;font-size:.98rem}
+.quote .who small{display:block;color:#9fbcc2;font-size:.8rem;font-weight:500}
+.quote.more{align-items:flex-start;justify-content:center;text-align:left;background:rgba(255,111,89,.08);border-color:rgba(255,111,89,.28)}
+.quote.more .big{font-family:"Rakkas",serif;font-size:2.6rem;color:var(--coral-2);line-height:1}
+.quote.more p{color:#dcebe4;font-weight:500;margin:6px 0 16px}
+
+/* ---------- gallery ---------- */
+.work{background:var(--sand)}
+.work-grid{display:grid;grid-template-columns:1fr;gap:16px}
+.shot{
+  position:relative;border-radius:var(--radius);overflow:hidden;
+  border:1px solid var(--line);background:var(--ink);aspect-ratio:4/3;
+}
+.shot img{width:100%;height:100%;object-fit:cover;transition:transform .5s ease}
+.shot:hover img{transform:scale(1.05)}
+.shot figcaption{
+  position:absolute;left:0;right:0;bottom:0;
+  padding:30px 16px 13px;color:#fff;font-weight:600;font-size:.93rem;
+  background:linear-gradient(180deg,transparent,rgba(6,38,51,.9));
+}
+.work-note{
+  margin-top:22px;font-size:.88rem;color:var(--body-soft);font-weight:500;
+  display:flex;gap:9px;align-items:flex-start;
+}
+.work-note svg{width:17px;height:17px;flex:none;margin-top:3px;color:var(--coral-deep)}
+
+/* ---------- big CTA ---------- */
+.cta{position:relative;color:var(--sand);isolation:isolate;text-align:center}
+.cta-bg{position:absolute;inset:0;z-index:-2;background:linear-gradient(135deg,var(--sea) 0%,var(--sea-deep) 100%)}
+.cta-bg::after{
+  content:"";position:absolute;inset:0;opacity:.5;
+  background:
+    radial-gradient(rgba(255,255,255,.1) 1.4px,transparent 1.5px) 0 0/18px 18px,
+    repeating-linear-gradient(90deg,rgba(255,255,255,.05) 0 30px,transparent 30px 60px);
+}
+.cta h2{font-size:clamp(2.9rem,8vw,4.8rem);text-shadow:0 3px 18px rgba(0,0,0,.2)}
+.cta p{max-width:620px;margin:14px auto 0;font-size:1.12rem;color:#eef6f2;font-weight:400}
+.cta-actions{display:flex;flex-wrap:wrap;gap:13px;justify-content:center;margin-top:28px}
+.cta-phone{
+  margin-top:22px;font-family:"Rakkas",serif;font-size:clamp(2.6rem,9vw,3.8rem);
+  color:#fff;text-decoration:none;display:inline-block;letter-spacing:.02em;
+}
+.cta-phone:hover{color:var(--ink)}
+
+/* ---------- footer ---------- */
+.footer{background:var(--ink);color:#a9c3c9;padding-top:54px;padding-bottom:32px}
+.footer-grid{display:grid;grid-template-columns:1fr;gap:30px;margin-bottom:32px}
+.footer .brand-name{color:var(--sand)}
+.footer h4{
+  font-family:"Akatab",sans-serif;font-weight:700;text-transform:uppercase;
+  letter-spacing:.12em;font-size:.76rem;color:var(--coral-2);margin:0 0 14px;
+}
+.footer a{color:#d3e4e2;text-decoration:none}
+.footer a:hover{color:#fff}
+.footer .brand{margin-bottom:16px}
+.footer .about{font-size:.95rem;line-height:1.65;max-width:350px;font-weight:400}
+.foot-list{list-style:none;margin:0;padding:0;display:grid;gap:9px;font-size:.96rem;font-weight:500}
+.foot-list li{display:flex;gap:10px;align-items:flex-start}
+.foot-list svg{width:17px;height:17px;flex:none;margin-top:3px;color:var(--coral-2)}
+.footer-bottom{
+  border-top:1px solid rgba(253,247,236,.13);padding-top:22px;
+  display:flex;flex-wrap:wrap;gap:12px 20px;justify-content:space-between;
+  align-items:center;font-size:.84rem;font-weight:500;
+}
+.footer-bottom a{color:#fff;font-weight:700}
+.serving{font-weight:600;color:#d3e4e2}
+
+/* ---------- reveal anim ---------- */
+.reveal{opacity:0;transform:translateY(22px);transition:opacity .6s ease,transform .6s ease}
+.reveal.in{opacity:1;transform:none}
+
+/* ---------- responsive ---------- */
+@media(min-width:600px){
+  .cards{grid-template-columns:1fr 1fr}
+  .why-grid{grid-template-columns:1fr 1fr}
+  .rev-grid{grid-template-columns:1fr 1fr}
+  .work-grid{grid-template-columns:1fr 1fr}
+  .header-call .lbl{display:inline}
+}
+@media(min-width:880px){
+  body{font-size:18px}
+  .section{padding-top:96px;padding-bottom:96px}
+  .header-nav{display:flex;margin-left:auto}
+  .header-cta{margin-left:24px}   /* desktop-only gap from nav — never leaks to mobile */
+  .hook-grid{grid-template-columns:1fr 1fr;gap:54px}
+  .cards{grid-template-columns:repeat(3,1fr)}
+  .why-grid{grid-template-columns:repeat(3,1fr)}
+  .hours-grid{grid-template-columns:1fr 1.1fr;gap:48px}
+  .footer-grid{grid-template-columns:1.5fr 1fr 1fr}
+  .work-grid{grid-template-columns:repeat(3,1fr)}
+}
+
+/* long brand name wraps in mobile header, never clips under call button */
+@media(max-width:560px){
+  .brand-name{white-space:normal;font-size:1.4rem;line-height:1.08;max-width:8.4em}
+  .brand-name span{font-size:.52rem}
+  .header-inner{gap:10px}
+}
+
+@media(prefers-reduced-motion:reduce){
+  *{scroll-behavior:auto!important}
+  .reveal{opacity:1;transform:none;transition:none}
+  .card:hover,.btn:hover,.shot:hover img{transform:none}
+}
+</style>
+</head>
+<body>
+
+<div class="stripe" aria-hidden="true"></div>
+
+<!-- ============ HEADER ============ -->
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="brand" href="#top" aria-label="Junk by the Sea home">
+      <span class="brand-mark" aria-hidden="true">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 6h18"/><path d="M8 6V4a2 2 0 0 1 2-2h4a2 2 0 0 1 2 2v2"/><path d="M5 6l1 14a2 2 0 0 0 2 2h8a2 2 0 0 0 2-2l1-14"/><path d="M12 11v6M9 11v6M15 11v6"/></svg>
+      </span>
+      <span class="brand-name">
+        <b>Junk by the Sea</b>
+        <span>Junk Removal &middot; Salinas, CA</span>
+      </span>
+    </a>
+
+    <nav class="header-nav" aria-label="Primary">
+      <a href="#how">How It Works</a>
+      <a href="#services">Services</a>
+      <a href="#reviews">Reviews</a>
+      <a href="#work">Our Work</a>
+    </nav>
+
+    <div class="header-cta">
+      <a class="header-call" href="tel:+18315945922" aria-label="Call Junk by the Sea at (831) 594-5922">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.9.34 1.85.57 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+        <span class="lbl">(831)&nbsp;594-5922</span>
+      </a>
+    </div>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- ============ HERO ============ -->
+  <section class="hero">
+    <div class="hero-bg">
+      <img src="https://images.unsplash.com/photo-1707905862671-5227ea6099ef?auto=format&fit=crop&w=1700&q=72" alt="A pickup truck towing a trailer loaded with old furniture and junk hauled away for removal">
+    </div>
+    <div class="wrap hero-inner">
+      <p class="badge"><span class="stars">&#9733;&#9733;&#9733;&#9733;&#9733;</span> Perfect 5.0 on Google &nbsp;&middot;&nbsp; 23 reviews &nbsp;&middot;&nbsp; Salinas, CA</p>
+      <h1>Junk gone.<em>Coast clear.</em></h1>
+      <p class="lede">Edward and the Junk by the Sea crew haul away whatever you&rsquo;re done with &mdash; old furniture, appliances, yard debris, whole cleanouts &mdash; all around Salinas, Monterey and the coast. Point at the pile or send a photo, get a fair quote fast, and it&rsquo;s loaded up and gone.</p>
+      <div class="hero-actions">
+        <a class="btn btn-primary" href="sms:+18315945922&body=Hi%20Edward%2C%20I%27d%20like%20a%20quote%20for%20junk%20removal.%20Here%27s%20a%20photo%3A">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M23 19a2 2 0 0 1-2 2H3a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h4l2-3h6l2 3h4a2 2 0 0 1 2 2z"/><circle cx="12" cy="13" r="4"/></svg>
+          Text a photo of your pile
+        </a>
+        <a class="btn btn-light" href="tel:+18315945922">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.9.34 1.85.57 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+          Call (831) 594-5922
+        </a>
+      </div>
+      <p class="hero-note">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M13 2 3 14h7l-1 8 10-12h-7z"/></svg>
+        On time, priced exactly as quoted, and the area left clean &mdash; every job.
+      </p>
+    </div>
+  </section>
+
+  <!-- ============ TRUST STRIP ============ -->
+  <section class="trust" aria-label="At a glance">
+    <div class="wrap trust-inner">
+      <div class="trust-item"><span class="k">5.0</span><div><span class="stars">&#9733;&#9733;&#9733;&#9733;&#9733;</span><br><span>23 Google reviews</span></div></div>
+      <div class="trust-item"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg><div>Salinas &amp; the coast<br><span>Monterey, Marina &amp; nearby</span></div></div>
+      <div class="trust-item"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="M12 7v5l3 2"/></svg><div>Reach out anytime<br><span>open 24 hours, 7 days</span></div></div>
+      <div class="trust-item"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg><div>Fair, upfront quotes<br><span>no surprises</span></div></div>
+    </div>
+  </section>
+
+  <!-- ============ HOOK / HOW IT WORKS ============ -->
+  <section class="hook section" id="how">
+    <div class="wrap">
+      <div class="hook-grid">
+        <div class="reveal">
+          <p class="eyebrow">The easy way to clear it out</p>
+          <h2>Point at it.<em>Consider it gone.</em></h2>
+          <p>No renting a truck, no wrestling a mattress down the stairs, no dump run. Whether it&rsquo;s a single item or a garage packed to the rafters, just reach out &mdash; a quick text with a photo is the fastest way to a price. You&rsquo;ll get a fair quote and someone who <em>shows up on time and makes it easy.</em></p>
+          <div class="hook-actions">
+            <a class="btn btn-primary" href="sms:+18315945922&body=Hi%20Edward%2C%20I%27d%20like%20a%20quote%20for%20junk%20removal.%20Here%27s%20a%20photo%3A">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M23 19a2 2 0 0 1-2 2H3a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h4l2-3h6l2 3h4a2 2 0 0 1 2 2z"/><circle cx="12" cy="13" r="4"/></svg>
+              Text (831) 594-5922
+            </a>
+            <a class="btn btn-ghost" href="tel:+18315945922" style="color:var(--sand);border-color:rgba(253,247,236,.5)">Or give a call</a>
+          </div>
+        </div>
+        <div class="hook-steps reveal">
+          <div class="step"><div class="step-num">1</div><div><h3>Call or text a photo</h3><p>Reach Edward at (831) 594-5922 &mdash; a quick photo of the pile gets you the fastest answer, any time of day.</p></div></div>
+          <div class="step"><div class="step-num">2</div><div><h3>Get a fair quote</h3><p>Quick response and a straight price &mdash; reviewers say it&rsquo;s &ldquo;exactly as quoted,&rdquo; with no runaround and no surprises.</p></div></div>
+          <div class="step"><div class="step-num">3</div><div><h3>Edward shows up on time</h3><p>He arrives when he says he will, ready to work &mdash; punctual and professional, something reviewers mention again and again.</p></div></div>
+          <div class="step"><div class="step-num">4</div><div><h3>Hauled off &amp; left clean</h3><p>Everything gets loaded and gone, and the area&rsquo;s left tidy behind him &mdash; done to your satisfaction.</p></div></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ SERVICES ============ -->
+  <section class="services section" id="services">
+    <div class="wrap">
+      <div class="section-head reveal">
+        <p class="eyebrow">What we haul</p>
+        <h2>If it&rsquo;s got to go, <em>it&rsquo;s gone.</em></h2>
+        <p>From a single item to a full property cleanout, Junk by the Sea does the lifting, the loading and the hauling &mdash; across Salinas, Monterey and the coast.</p>
+      </div>
+
+      <div class="cards">
+        <article class="card reveal">
+          <div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 12h18v6H3z"/><path d="M5 12V8a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2v4"/><path d="M4 18v2M20 18v2"/></svg></div>
+          <h4>Furniture &amp; Mattress Removal</h4>
+          <p>Old couches, beds, mattresses, dressers and the heavy, awkward stuff. Edward loads it up so you don&rsquo;t have to lift a thing &mdash; one reviewer just needed an unwanted bed out of the garage.</p>
+        </article>
+        <article class="card reveal">
+          <div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="5" y="3" width="14" height="18" rx="2"/><path d="M9 7h6M9 11h6"/></svg></div>
+          <h4>Appliance Removal</h4>
+          <p>Fridges, washers, dryers, stoves and water heaters hauled out and carried off &mdash; no straining your back or scratching the floors on the way.</p>
+        </article>
+        <article class="card reveal">
+          <div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 9.5 12 3l9 6.5"/><path d="M5 8.5V21h14V8.5"/><path d="M9 21v-6h6v6"/></svg></div>
+          <h4>Garage &amp; Property Cleanouts</h4>
+          <p>Garages, sheds, closets and full property cleanouts. Whatever&rsquo;s piled up over the years, it gets cleared out and the space handed back to you.</p>
+        </article>
+        <article class="card reveal">
+          <div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2c1.5 3 4 4.5 4 8a4 4 0 0 1-8 0c0-3.5 2.5-5 4-8z"/><path d="M6 20h12"/><path d="M9 20v-3M15 20v-3"/></svg></div>
+          <h4>Yard Debris &amp; Green Waste</h4>
+          <p>Branches, brush, old fencing and piles of yard debris hauled away in no time &mdash; then the area raked and left tidy.</p>
+        </article>
+        <article class="card reveal">
+          <div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 17h13v-4l-3-4H3z"/><path d="M16 11h3l2 3v3h-5"/><circle cx="6.5" cy="18.5" r="1.8"/><circle cx="17.5" cy="18.5" r="1.8"/></svg></div>
+          <h4>Single Items &amp; Small Loads</h4>
+          <p>Just one thing to lose? No job&rsquo;s too small. Quick response, a fair price, and it&rsquo;s off your hands the same easy way.</p>
+        </article>
+        <article class="card reveal">
+          <div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4h16v6H4z"/><path d="M6 10v10h12V10"/><path d="M10 14h4"/></svg></div>
+          <h4>Whole-Home &amp; Estate Cleanouts</h4>
+          <p>Moving, downsizing or clearing a whole home? The crew handles the big jobs start to finish &mdash; efficient, careful, and done when they say.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ WHY US ============ -->
+  <section class="why section">
+    <div class="wrap">
+      <div class="section-head reveal">
+        <p class="eyebrow">Why folks keep calling</p>
+        <h2>On time. Fair. <em>Gone for good.</em></h2>
+        <p>The same things come up over and over in the Google reviews &mdash; here&rsquo;s what you can count on when Junk by the Sea shows up.</p>
+      </div>
+      <div class="why-grid">
+        <div class="why-item reveal"><div class="chk"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg></div><div><h3>Shows up on time</h3><p>&ldquo;Arrived on time&rdquo; and &ldquo;punctual&rdquo; &mdash; reliability reviewers call out again and again.</p></div></div>
+        <div class="why-item reveal"><div class="chk"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/></svg></div><div><h3>Quick to respond</h3><p>&ldquo;Fast response times&rdquo; &mdash; reach out and you hear back fast, day or night.</p></div></div>
+        <div class="why-item reveal"><div class="chk"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="12" y1="1" x2="12" y2="23"/><path d="M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6"/></svg></div><div><h3>Priced as quoted</h3><p>&ldquo;The pricing was exactly as quoted&rdquo; &mdash; a fair, upfront number with no surprises at the end.</p></div></div>
+        <div class="why-item reveal"><div class="chk"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg></div><div><h3>Leaves it clean</h3><p>&ldquo;Left the area completely to my satisfactory&rdquo; &mdash; the junk goes and the space is left tidy.</p></div></div>
+        <div class="why-item reveal"><div class="chk"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21s-7-4.35-9.5-8.5C1 9 2.5 5.5 6 5.5c2 0 3.2 1.2 4 2.3.8-1.1 2-2.3 4-2.3 3.5 0 5 3.5 3.5 7C19 16.65 12 21 12 21z"/></svg></div><div><h3>Easy &amp; professional</h3><p>&ldquo;Made the entire process effortless&rdquo; &mdash; friendly, professional, and genuinely easy to work with.</p></div></div>
+        <div class="why-item reveal"><div class="chk"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M23 4v6h-6"/><path d="M20.49 15a9 9 0 1 1-2.12-9.36L23 10"/></svg></div><div><h3>Locals recommend him</h3><p>&ldquo;Will definitely hire again&rdquo; and &ldquo;highly recommend&rdquo; &mdash; the reason it&rsquo;s a perfect 5.0 across 23 reviews.</p></div></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ HOURS ============ -->
+  <section class="hours section">
+    <div class="wrap">
+      <div class="hours-card reveal">
+        <div class="hours-grid">
+          <div>
+            <p class="eyebrow">Hours</p>
+            <h2>Reach out any time, day or night</h2>
+            <p>Junk piling up at an odd hour? Call or send a text with a photo whenever it&rsquo;s on your mind &mdash; Junk by the Sea is available around the clock across Salinas, Monterey and the coast.</p>
+            <span class="hours-open"><span class="dot" aria-hidden="true"></span> Open 24 hours &middot; 7 days a week</span>
+          </div>
+          <ul class="hours-list" aria-label="Hours of operation">
+            <li><span class="day">Monday</span><span class="time">Open 24 hours</span></li>
+            <li><span class="day">Tuesday</span><span class="time">Open 24 hours</span></li>
+            <li><span class="day">Wednesday</span><span class="time">Open 24 hours</span></li>
+            <li><span class="day">Thursday</span><span class="time">Open 24 hours</span></li>
+            <li><span class="day">Friday</span><span class="time">Open 24 hours</span></li>
+            <li><span class="day">Saturday</span><span class="time">Open 24 hours</span></li>
+            <li><span class="day">Sunday</span><span class="time">Open 24 hours</span></li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ REVIEWS ============ -->
+  <section class="reviews section" id="reviews">
+    <div class="wrap">
+      <div class="section-head reveal">
+        <p class="eyebrow">Straight from Google</p>
+        <h2>23 reviews. <em>A perfect 5.0.</em></h2>
+        <div class="rev-rating"><span class="big">5.0</span><span class="stars">&#9733;&#9733;&#9733;&#9733;&#9733;</span><span>23 reviews on Google</span></div>
+      </div>
+      <div class="rev-grid">
+        <figure class="quote reveal">
+          <div class="stars" aria-label="5 out of 5 stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+          <blockquote>&ldquo;Was finally able to get rid of all this junk at a decent price!! Fast response times and great service &mdash; definitely would call Edward again! Support your local business!&rdquo;</blockquote>
+          <figcaption class="who"><span class="av" aria-hidden="true">J</span><div><b>Joe</b><small>Google review</small></div></figcaption>
+        </figure>
+        <figure class="quote reveal">
+          <div class="stars" aria-label="5 out of 5 stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+          <blockquote>&ldquo;Edward arrived on time and was very professional. The process was explained, and the work was done in a timely manner. The pricing was exactly as quoted, and they left the area completely to my satisfactory. I highly recommend him.&rdquo;</blockquote>
+          <figcaption class="who"><span class="av" aria-hidden="true">N</span><div><b>Nydia Fraga-Duran</b><small>Google review</small></div></figcaption>
+        </figure>
+        <figure class="quote reveal">
+          <div class="stars" aria-label="5 out of 5 stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+          <blockquote>&ldquo;Edward at Junk by the Sea was professional, punctual, and made the entire process effortless. Highly recommend him to anyone in Monterey and surrounding areas looking for reliable junk removal and great customer service.&rdquo;</blockquote>
+          <figcaption class="who"><span class="av" aria-hidden="true">D</span><div><b>Daniel Yakobchuk</b><small>Google review</small></div></figcaption>
+        </figure>
+        <figure class="quote reveal">
+          <div class="stars" aria-label="5 out of 5 stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+          <blockquote>&ldquo;Excellent service by Edward. We called for a quick junk removal to get rid of an unwanted bed in our garage. Edward was fast and reliable and provided excellent customer service! Will be using again for all of our hauling needs!&rdquo;</blockquote>
+          <figcaption class="who"><span class="av" aria-hidden="true">A</span><div><b>Adam Martinez</b><small>Google review</small></div></figcaption>
+        </figure>
+        <figure class="quote reveal">
+          <div class="stars" aria-label="5 out of 5 stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+          <blockquote>&ldquo;Edward was professional, on time, and made the whole process easy. He loaded everything quickly and left the area clean. Fair pricing and great communication. I would definitely use Junk by the Sea again.&rdquo;</blockquote>
+          <figcaption class="who"><span class="av" aria-hidden="true">D</span><div><b>Desi Simo</b><small>Google review</small></div></figcaption>
+        </figure>
+        <figure class="quote more reveal">
+          <div class="big">5.0&#9733;</div>
+          <p>Every one of Junk by the Sea&rsquo;s 23 Google reviews is a five-star review &mdash; on time, fair, and effortless, again and again.</p>
+          <a class="btn btn-primary" href="sms:+18315945922&body=Hi%20Edward%2C%20I%27d%20like%20a%20quote%20for%20junk%20removal.%20Here%27s%20a%20photo%3A">Get your quote</a>
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ OUR WORK ============ -->
+  <section class="work section" id="work">
+    <div class="wrap">
+      <div class="section-head reveal">
+        <p class="eyebrow">On the job</p>
+        <h2>Loaded up &amp; <em>hauled off</em></h2>
+        <p>Junk removal, cleanouts and hauling &mdash; the kind of work Junk by the Sea shows up for every day around Salinas, Monterey and the coast.</p>
+      </div>
+      <div class="work-grid">
+        <figure class="shot reveal"><img loading="lazy" src="https://images.unsplash.com/photo-1612145342813-849b0c3e7f71?auto=format&fit=crop&w=700&q=68" alt="A worker loading bags of debris and junk into the back of a truck on a street"><figcaption>Junk loaded by hand</figcaption></figure>
+        <figure class="shot reveal"><img loading="lazy" src="https://images.unsplash.com/photo-1614359835514-92f8ba196357?auto=format&fit=crop&w=700&q=68" alt="A two-person crew carrying a large item out to a hauling truck"><figcaption>Heavy items carried out</figcaption></figure>
+        <figure class="shot reveal"><img loading="lazy" src="https://images.unsplash.com/photo-1637417494980-c9b1992df445?auto=format&fit=crop&w=700&q=68" alt="A utility trailer covered with a blue tarp ready to haul a load away"><figcaption>Loaded &amp; tarped for the haul</figcaption></figure>
+        <figure class="shot reveal"><img loading="lazy" src="https://images.unsplash.com/photo-1607536243899-57a307af22c4?auto=format&fit=crop&w=700&q=68" alt="A large bin ready for a cleanout job by a fence"><figcaption>Bins &amp; cleanout jobs</figcaption></figure>
+        <figure class="shot reveal"><img loading="lazy" src="https://images.unsplash.com/photo-1773852184074-e7ecb1dd3665?auto=format&fit=crop&w=700&q=68" alt="A hauling truck tipping a load of junk out at a disposal site"><figcaption>Hauled off &amp; disposed of</figcaption></figure>
+        <figure class="shot reveal"><img loading="lazy" src="https://images.unsplash.com/photo-1717667745836-145a38948ebf?auto=format&fit=crop&w=700&q=68" alt="A worker in high-visibility gear moving a load of debris for responsible disposal"><figcaption>Sorted &amp; taken away</figcaption></figure>
+      </div>
+      <p class="work-note">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><line x1="12" y1="16" x2="12" y2="12"/><line x1="12" y1="8" x2="12.01" y2="8"/></svg>
+        Sample imagery shown as placeholders &mdash; we&rsquo;ll swap in real photos of Edward&rsquo;s truck and jobs once your site goes live.
+      </p>
+    </div>
+  </section>
+
+  <!-- ============ BIG CTA ============ -->
+  <section class="cta section">
+    <div class="cta-bg" aria-hidden="true"></div>
+    <div class="wrap reveal">
+      <h2>Got a pile by the sea?</h2>
+      <p>Send Edward a photo of your junk and you&rsquo;ll get a fair quote fast &mdash; then Junk by the Sea shows up on time, loads it up, and leaves the area clean. Salinas, Monterey and the coast.</p>
+      <div class="cta-actions">
+        <a class="btn btn-primary" href="sms:+18315945922&body=Hi%20Edward%2C%20I%27d%20like%20a%20quote%20for%20junk%20removal.%20Here%27s%20a%20photo%3A">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M23 19a2 2 0 0 1-2 2H3a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h4l2-3h6l2 3h4a2 2 0 0 1 2 2z"/><circle cx="12" cy="13" r="4"/></svg>
+          Text us a photo
+        </a>
+        <a class="btn btn-ghost" href="tel:+18315945922" style="color:#fff;border-color:rgba(255,255,255,.7)">Call instead</a>
+      </div>
+      <a class="cta-phone" href="tel:+18315945922">(831) 594-5922</a>
+    </div>
+  </section>
+
+</main>
+
+<!-- ============ FOOTER ============ -->
+<footer class="footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <a class="brand" href="#top" aria-label="Junk by the Sea">
+          <span class="brand-mark" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 6h18"/><path d="M8 6V4a2 2 0 0 1 2-2h4a2 2 0 0 1 2 2v2"/><path d="M5 6l1 14a2 2 0 0 0 2 2h8a2 2 0 0 0 2-2l1-14"/><path d="M12 11v6M9 11v6M15 11v6"/></svg>
+          </span>
+          <span class="brand-name"><b>Junk by the Sea</b><span>Junk Removal &middot; Salinas, CA</span></span>
+        </a>
+        <p class="about">Friendly, on-time junk removal and hauling &mdash; furniture, appliances, yard debris and full property cleanouts &mdash; for Salinas, Monterey and the coast. Point at what&rsquo;s got to go and Edward handles the rest.</p>
+      </div>
+      <div>
+        <h4>Get a quote</h4>
+        <ul class="foot-list">
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.9.34 1.85.57 2.81.7A2 2 0 0 1 22 16.92z"/></svg><a href="tel:+18315945922">Call (831) 594-5922</a></li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M23 19a2 2 0 0 1-2 2H3a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h4l2-3h6l2 3h4a2 2 0 0 1 2 2z"/><circle cx="12" cy="13" r="4"/></svg><a href="sms:+18315945922&body=Hi%20Edward%2C%20I%27d%20like%20a%20quote%20for%20junk%20removal.%20Here%27s%20a%20photo%3A">Text a photo of the pile</a></li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M13 2 3 14h7l-1 8 10-12h-7z"/></svg><span>Fast to respond &middot; fair quotes</span></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Hours &amp; area</h4>
+        <ul class="foot-list">
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="M12 7v5l3 2"/></svg><span>Open 24 hours<br>7 days a week</span></li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg><span class="serving">Serving Salinas, Monterey, Marina &amp; the coast</span></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>&copy; 2026 Junk by the Sea &middot; Salinas, CA</span>
+      <span>Website by <a href="https://wilsoninnovations.net" rel="noopener">Wilson Innovations</a></span>
+    </div>
+  </div>
+</footer>
+
+<!-- ============ LocalBusiness JSON-LD ============ -->
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"LocalBusiness",
+  "name":"Junk by the Sea",
+  "image":"https://images.unsplash.com/photo-1707905862671-5227ea6099ef?auto=format&fit=crop&w=1200&q=70",
+  "url":"https://wilsoninnovations.net/junk-by-the-sea/",
+  "telephone":"+18315945922",
+  "address":{
+    "@type":"PostalAddress",
+    "streetAddress":"9620 Sandbur Pl",
+    "addressLocality":"Salinas",
+    "addressRegion":"CA",
+    "postalCode":"93907",
+    "addressCountry":"US"
+  },
+  "areaServed":[
+    {"@type":"City","name":"Salinas"},
+    {"@type":"City","name":"Monterey"},
+    {"@type":"City","name":"Marina"},
+    {"@type":"AdministrativeArea","name":"Monterey Peninsula"}
+  ],
+  "description":"Junk removal and hauling, furniture and appliance removal, yard debris, and full property cleanouts serving Salinas, Monterey and the coast, California.",
+  "openingHoursSpecification":[
+    {"@type":"OpeningHoursSpecification","dayOfWeek":["Monday","Tuesday","Wednesday","Thursday","Friday","Saturday","Sunday"],"opens":"00:00","closes":"23:59"}
+  ],
+  "aggregateRating":{
+    "@type":"AggregateRating",
+    "ratingValue":"5.0",
+    "reviewCount":"23"
+  }
+}
+</script>
+
+<script>
+(function(){
+  var els=document.querySelectorAll('.reveal');
+  var reduce=window.matchMedia&&window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  if(reduce||!('IntersectionObserver'in window)){
+    els.forEach(function(e){e.classList.add('in');});
+    return;
+  }
+  var io=new IntersectionObserver(function(entries){
+    entries.forEach(function(en){
+      if(en.isIntersecting){en.target.classList.add('in');io.unobserve(en.target);}
+    });
+  },{rootMargin:'0px 0px -8% 0px',threshold:0.08});
+  els.forEach(function(e){io.observe(e);});
+})();
+</script>
+
+</body>
+</html>
